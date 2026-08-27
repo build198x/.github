@@ -1,11 +1,13 @@
 # Build198x — org container
 
+> Read [`PRINCIPLES.md`](.github/PRINCIPLES.md) first.
+
 This folder is the org container for the **`build198x` GitHub organisation**. It is not a Git repo; each child folder is an independent repo with its own remote. Commit inside the repo that owns the file.
 
 Build198x is the 198x family's **build-tools pipeline** — asset conversion, data
 packing, and media mastering: everything between authored source/assets and a
 runnable artifact that is neither assembly (Asm198x) nor emulation (Emu198x). See
-the umbrella context at [`../CLAUDE.md`](../CLAUDE.md) and the binding decision at
+the umbrella context at [`../AGENTS.md`](../AGENTS.md) and the binding decision at
 [`../decisions/build198x-build-tools.md`](../decisions/build198x-build-tools.md).
 
 **Status: active.** The flagship workspace contains the current build-tools
