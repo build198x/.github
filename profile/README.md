@@ -18,3 +18,7 @@ Inherited rules: native output only (never a bespoke format), every tool validat
 ## Part of the 198x family
 
 A sibling project to retro-computing curriculum, emulator, assembler, media-player, and cataloguing work that share a hardware-reference layer.
+
+## Foundations
+
+Every project in the 198x family shares three documents: [why it exists](https://github.com/build198x/.github/blob/main/MANIFESTO.md), [the principles it decides by](https://github.com/build198x/.github/blob/main/PRINCIPLES.md), and [how it works on a subject](https://github.com/build198x/.github/blob/main/PRACTICE.md).
