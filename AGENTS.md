@@ -36,4 +36,4 @@ work. The wider tool roster remains demand-gated per tool.
   program-framing handoff (Asm198x's
   [`../Asm198x/asm198x/decisions/assemble-io-model.md`](../Asm198x/asm198x/decisions/assemble-io-model.md)).
 - **Cross-project decisions** live in the umbrella [`../decisions/`](../decisions/);
-  Build198x-only decisions live in `build198x/decisions/` once it starts.
+  Build198x-only decisions live in [`build198x/decisions/`](build198x/decisions/).
