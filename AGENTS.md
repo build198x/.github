@@ -22,6 +22,7 @@ work. The wider tool roster remains demand-gated per tool.
 | [`.github/`](.github/) | `build198x/.github` | Org profile (`profile/README.md`) and shared community-health files. |
 | [`docs/`](docs/) | `build198x/docs` | Design notes; user docs in time. |
 | [`build198x.github.io/`](build198x.github.io/) | `build198x/build198x.github.io` | Public site (Astro, GitHub Pages via Actions). House style mirrors `emu198x.github.io`. |
+| [`setup-build198x/`](setup-build198x/) | `build198x/setup-build198x` | GitHub Action that installs Build198x on a runner, from a release held to a SHA-256 digest or from a commit built from source. |
 
 ## Working here
 
