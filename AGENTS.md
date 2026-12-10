@@ -7,8 +7,7 @@ This folder is the org container for the **`build198x` GitHub organisation**. It
 Build198x is the 198x family's **build-tools pipeline** — asset conversion, data
 packing, and media mastering: everything between authored source/assets and a
 runnable artifact that is neither assembly (Asm198x) nor emulation (Emu198x). See
-the umbrella context at [`../AGENTS.md`](../AGENTS.md) and the binding decision at
-[`../decisions/build198x-build-tools.md`](../decisions/build198x-build-tools.md).
+the umbrella's project context (private; not part of this repository) and the binding decision, the umbrella's decision *Build198x is a sibling — the build-tools pipeline (asset conversion, packing, media mastering)* (private; not part of this repository).
 
 **Status: active.** The flagship workspace contains the current build-tools
 implementation, including the shared media capability layer and image conversion
