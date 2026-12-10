@@ -7,7 +7,7 @@ This folder is the org container for the **`build198x` GitHub organisation**. It
 Build198x is the 198x family's **build-tools pipeline** — asset conversion, data
 packing, and media mastering: everything between authored source/assets and a
 runnable artifact that is neither assembly (Asm198x) nor emulation (Emu198x). See
-the umbrella's project context (private; not part of this repository) and the binding decision, the umbrella's decision *Build198x is a sibling — the build-tools pipeline (asset conversion, packing, media mastering)* (private; not part of this repository).
+the 198x family's shared project context (private; not part of this repository) and the binding decision, the 198x family's decision *Build198x is a sibling — the build-tools pipeline (asset conversion, packing, media mastering)* (private; not part of this repository).
 
 **Status: active.** The flagship workspace contains the current build-tools
 implementation, including the shared media capability layer and image conversion
@@ -35,5 +35,5 @@ work. The wider tool roster remains demand-gated per tool.
   `.sna`, `.tap`, hunk, ADF, …), never a bespoke format, and meets Asm198x at the
   program-framing handoff (Asm198x's
   [`../Asm198x/asm198x/decisions/assemble-io-model.md`](../Asm198x/asm198x/decisions/assemble-io-model.md)).
-- **Cross-project decisions** live in the umbrella's decisions (private; not part of this repository);
+- **Cross-project decisions** live in the 198x family's decisions (private; not part of this repository);
   Build198x-only decisions live in [`build198x/decisions/`](build198x/decisions/).
