@@ -36,5 +36,5 @@ work. The wider tool roster remains demand-gated per tool.
   `.sna`, `.tap`, hunk, ADF, …), never a bespoke format, and meets Asm198x at the
   program-framing handoff (Asm198x's
   [`../Asm198x/asm198x/decisions/assemble-io-model.md`](../Asm198x/asm198x/decisions/assemble-io-model.md)).
-- **Cross-project decisions** live in the umbrella [`../decisions/`](../decisions/);
+- **Cross-project decisions** live in the umbrella's decisions (private; not part of this repository);
   Build198x-only decisions live in [`build198x/decisions/`](build198x/decisions/).
